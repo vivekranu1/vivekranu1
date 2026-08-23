@@ -1,8 +1,8 @@
 # Hi, I’m Vivek Kumar 
 
-Data Analyst / BI Analyst with **3+ years of hands-on analytics and BI experience** and **8+ years of overall professional exposure**, focused on transforming raw data into **reliable metrics, dashboards, and decision-support insights**.
+Data Analyst / BI Analyst with **3+ years of hands-on analytics and BI experience**, focused on transforming raw data into **reliable metrics, dashboards, and decision-support insights**.
 
-I specialize in **SQL-driven analysis, KPI design, and business intelligence dashboards** using Tableau, Power BI, and Excel. My work supports sales, operations, and leadership teams in tracking performance, identifying bottlenecks, and prioritizing actions.
+I specialize in **SQL-driven analysis, KPI design, and business intelligence dashboards** using Tableau, Power BI, Microsoft Fabric and Excel. My work supports sales, operations, and leadership teams in tracking performance, identifying bottlenecks, and prioritizing actions.
 
 ---
 
