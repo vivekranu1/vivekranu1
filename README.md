@@ -77,7 +77,7 @@ I specialize in **SQL-driven analysis, KPI design, and business intelligence das
 
 ##  Let’s Connect
 
-- LinkedIn: *([[Linkedin](https://www.linkedin.com/in/vivekranu1/)])*  
+- LinkedIn: *([[LinkedIn](https://www.linkedin.com/in/vivekranu1/)])*  
 - Email: vivekranu1@gmail.com  
 
 Thanks for visiting my GitHub profile!
